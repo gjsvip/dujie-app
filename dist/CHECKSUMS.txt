@@ -1,0 +1,17 @@
+# 渡劫博客多端客户端 安装包校验值
+
+生成时间：2026-12-06
+版本：1.0.0
+
+| 平台 | 文件 | SHA256 |
+|---|---|---|
+| Android | dujie-blog-v1.0.0.apk | e92b23f82a98bea91fdd6086771b825555a06fa1956214d3db65e4690aaf30ba |
+| iOS | dujie-blog-1.0.0.ipa | 8d67b9ba08830bc5f73872ec71bd7f3bdcdfce9e66bab05282f85e68c9d113da |
+| Linux (deb) | DujieBlog_1.0.0_amd64.deb | 4936f84d8f138180f335350b318f0d8e704183b2b58ab15aab2df2223d20be29 |
+| Linux (AppImage) | DujieBlog_1.0.0_amd64.AppImage | 820fea593bf56b4e0f5912af3427334c53c01db8620149351ffde0a70b2b7bb2 |
+| Linux (rpm) | DujieBlog-1.0.0-1.x86_64.rpm | ce2d501feecf1a657b975512a1ca7bc79c8b68e880dc9bbb490797d839df9d08 |
+| macOS (dmg) | DujieBlog_1.0.0_aarch64.dmg | 4f2cd1d4b2193483de218cd2021b818bc1061b7797ffaec914f0cd15ed5e5fb7 |
+| Windows (exe) | DujieBlog_1.0.0_x64-setup.exe | dbdef8b134d3923f642ed834b8f868cab139bb228f57174934181d01950f5a93 |
+| Windows (msi) | DujieBlog_1.0.0_x64_en-US.msi | 57d6d6f099891f5bc4df58fd945beef46ed6b703215dea8ed1ec12a73e1c13c9 |
+
+校验方法：`sha256sum 文件名`，与上表比对。
