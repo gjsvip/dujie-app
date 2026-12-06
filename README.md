@@ -10,9 +10,9 @@
 |---|---|---|---|
 | Android | `.apk` | [dujie-blog-android](https://github.com/gjsvip/dujie-blog-android/releases) | ✅ 已发布 |
 | iOS | `.ipa`（未签名） | [dujie-blog-ios](https://github.com/gjsvip/dujie-blog-ios/releases) | ✅ 已发布 |
-| Windows | `.exe` / `.msi` | [dujie-blog-desktop](https://github.com/gjsvip/dujie-blog-desktop/releases) | 🔄 构建中 |
-| Linux | `.deb` / `.AppImage` | [dujie-blog-desktop](https://github.com/gjsvip/dujie-blog-desktop/releases) | 🔄 构建中 |
-| macOS | `.dmg` | [dujie-blog-desktop](https://github.com/gjsvip/dujie-blog-desktop/releases) | 🔄 构建中 |
+| Windows | `.exe` / `.msi` | [dujie-blog-desktop](https://github.com/gjsvip/dujie-blog-desktop/releases) | ✅ 已发布 |
+| Linux | `.deb` / `.AppImage` / `.rpm` | [dujie-blog-desktop](https://github.com/gjsvip/dujie-blog-desktop/releases) | ✅ 已发布 |
+| macOS | `.dmg` | [dujie-blog-desktop](https://github.com/gjsvip/dujie-blog-desktop/releases) | ✅ 已发布 |
 | HarmonyOS NEXT | 工程源码（HAP 需 DevEco 编译） | [dujie-blog-harmony](https://github.com/gjsvip/dujie-blog-harmony) | ✅ 工程就绪 |
 
 ## 安装说明
